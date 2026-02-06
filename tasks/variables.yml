@@ -16,7 +16,7 @@
   when: ansible_facts.distribution == 'Amazon'
 
 - name: Include OS-specific variables (Fedora).
-  include_vars: "{{ ansible_facts.distribution }}-{{ ansible_facts.distribution_version.split('.')[0] }}.yml"
+  include_vars: "{{ ansible_facts.distribution }}.yml"
   when: ansible_facts.distribution == 'Fedora'
 
 - name: Define postgresql_packages.
